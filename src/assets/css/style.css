@@ -1,0 +1,52 @@
+
+/* latin-ext */
+@font-face {
+  font-family: 'Karla';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url(../fonts/Karla-VariableFont_wght.ttf) format('ttf');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+:root {
+    --bg-color:#E0F1E7;
+    --primary-color:#0c7d69;
+    --border-color:#929c9b;
+    --white-color:#fff;
+}
+
+body {
+    font-family: 'Karla', sans-serif;
+}
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+}
+main {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+    background-color: var(--bg-color);
+}
+
+footer {
+    padding: 1rem;
+    font-size: 0.6875rem; 
+    text-align: center;
+    a {
+        color: hsl(228, 45%, 44%);
+    }
+}
+.page-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contact-form {
+background-color: var(--white-color);
+padding: 2rem;
+width: clamp(45ch, 50%, 90ch);
+border-radius: 1.25rem;
+box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+}
